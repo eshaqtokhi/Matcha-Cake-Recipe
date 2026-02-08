@@ -1,0 +1,120 @@
+@charset "UTF-8";
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: pink;
+    color: white;
+}
+header{
+    background-color: palevioletred;
+    padding: 2rem 1rem;
+    width: 100%;
+    color: white;
+    text-align: center;
+    height: auto;
+}
+nav{
+    width: 100%;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    float: left;
+    width: 33%;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+nav ul li:hover{
+    background-color: rgb(179, 25, 99);
+}
+.first img{
+    clear: both;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    height: auto;
+}
+#About{
+    text-align: center;
+}
+p{
+    text-align: justify;
+}
+div img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: all 0.5s ease;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    opacity: 0.8;
+}
+div img:hover{
+    border-radius: 20px;
+    opacity: 1;
+}
+.divfirst{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.master{
+    float: left;
+    width: 30%;
+    height: auto;
+    margin: 0.1rem;
+}
+#middle{
+    margin-left: 4%;
+    margin-right: 3%;
+}
+#last{
+    float: right;
+}
+#Ingredients{
+    clear: both;
+    text-align: center;
+
+}
+#Instructions{
+    clear: both;
+    text-align: center;
+}
+#parttwo{
+    margin-left: 4%;
+    margin-right: 3%;
+}
+#partthree{
+    float: right;
+}
+.container{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.quote{
+    background-color: white;
+    color: pink;
+    padding: 2rem;
+}
+footer{
+    background-color: palevioletred;
+    padding: 2rem 1rem;
+    width: 100%;
+    color: white;
+    text-align: center;
+    height: auto;
+}
+footer p{
+    text-align: center;
+    
+}
